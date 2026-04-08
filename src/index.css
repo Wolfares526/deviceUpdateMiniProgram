@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Grotesk", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary: #536500;
+  --color-primary-container: #AACC0E;
+  --color-on-primary: #FFFFFF;
+  --color-on-primary-container: #171E00;
+  
+  --color-surface: #F9F9F9;
+  --color-surface-container-low: #F3F3F3;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-highest: #E2E2E2;
+  
+  --color-on-surface: #1A1C1C;
+  --color-on-surface-variant: #454935;
+  
+  --color-outline-variant: #C5C9AF;
+  
+  --radius-xl: 0.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+}
+
+.kinetic-grid {
+  background-image: radial-gradient(circle, var(--color-outline-variant) 1px, transparent 1px);
+  background-size: 24px 24px;
+  opacity: 0.1;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #536500 0%, #AACC0E 100%);
+}
+
+.dot-grid {
+  background-image: radial-gradient(circle, var(--color-outline-variant) 1px, transparent 1px);
+  background-size: 16px 16px;
+  opacity: 0.1;
+}
